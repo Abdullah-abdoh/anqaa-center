@@ -1,143 +1,185 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ar" dir="rtl">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>مركز العنقاء الطبي والتعليمي</title>
     <!-- ربط ملف التنسيق الخارجي -->
-    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/style.css" />
     <!-- مكتبة الأيقونات لتصميم الأزرار والناف بار -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-</head>
-<body>
-
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+  </head>
+  <body>
     <!-- شاشة التحميل (Preloader) -->
     <div id="preloader">
-        <div class="loader-content">
-            <!-- [ملاحظة: ضع مسار اللوغو الخاص بك هنا في خانة src، مثلاً: images/logo.png] -->
-            <img src="image/logo.png" alt="شعار المركز" class="preloader-logo">
-            <div class="spinner"></div>
-        </div>
+      <div class="loader-content">
+        <!-- [ملاحظة: ضع مسار اللوغو الخاص بك هنا في خانة src، مثلاً: images/logo.png] -->
+        <img src="image/logo.png" alt="شعار المركز" class="preloader-logo" />
+        <div class="spinner"></div>
+      </div>
     </div>
 
     <!-- الناف بار الثابتة -->
     <header class="navbar">
-        <div class="nav-container">
-            <!-- اللوغو -->
-            <div class="logo-area">
-                <!-- [ملاحظة: ضع مسار اللوغو المصغر هنا في خانة src] -->
-                <img src="image/logo.png" alt="Logo" class="nav-logo">
-                <span>مركز العنقاء</span>
-            </div>
-
-            <!-- الروابط المرجعية -->
-            <nav class="nav-links">
-                <a href="#home">الرئيسية</a>
-                <a href="#about">عن المركز</a>
-                <a href="#works">أعمالنا</a>
-                <a href="#footer">تواصل معنا</a>
-                <a href="doctor.html">الأطباء</a>
-            </nav>
-
-            <!-- الأزرار (تسجيل الدخول + تبديل الوضع) -->
-            <div class="nav-actions">
-                <button id="theme-toggle" class="icon-btn" title="تبديل الوضع الليلي/النهاري">
-                    <i class="fa-solid fa-moon"></i>
-                </button>
-                <a href="#" class="login-btn">تسجيل الدخول</a>
-            </div>
+      <div class="nav-container">
+        <!-- اللوغو -->
+        <div class="logo-area">
+          <!-- [ملاحظة: ضع مسار اللوغو المصغر هنا في خانة src] -->
+          <img src="image/logo.png" alt="Logo" class="nav-logo" />
+          <span>مركز العنقاء</span>
         </div>
+
+        <!-- الروابط المرجعية -->
+        <nav class="nav-links">
+          <a href="#home">الرئيسية</a>
+          <a href="#about">عن المركز</a>
+          <a href="#works">أعمالنا</a>
+          <a href="#footer">تواصل معنا</a>
+          <a href="doctor.html">الأطباء</a>
+        </nav>
+
+        <!-- الأزرار (تسجيل الدخول + تبديل الوضع) -->
+        <div class="nav-actions">
+          <button
+            id="theme-toggle"
+            class="icon-btn"
+            title="تبديل الوضع الليلي/النهاري"
+          >
+            <i class="fa-solid fa-moon"></i>
+          </button>
+          <a href="#" class="login-btn">تسجيل الدخول</a>
+          <button
+            id="menu-btn"
+            class="icon-btn menu-toggle-btn"
+            title="القائمة"
+          >
+            <i class="fa-solid fa-bars"></i>
+          </button>
+        </div>
+      </div>
     </header>
 
     <!-- 1. سكشن الرئيسية (Hero Section) - بحجم شاشة كاملة -->
     <section id="home" class="full-screen-section hero-section">
-        <div class="hero-content">
-            <div class="hero-text">
-                <h1>أهلاً بكم في مركز العنقاء</h1>
-                <p>نقدم أفضل الحلول التعليمية والتدريبية والاستشارية بأعلى معايير الجودة والاحترافية لمستقبل أفضل.</p>
-                <a href="#about" class="main-btn">اكتشف المزيد</a>
-            </div>
-            <!-- الصورة على اليمين حسب الطلب -->
-            <div class="hero-image">
-                <img src="https://images.unsplash.com/photo-1531482615713-2afd69097998?auto=format&fit=crop&w=600&q=80" alt="تعليم وتدريب">
-            </div>
+      <div class="hero-content">
+        <div class="hero-text">
+          <h1>أهلاً بكم في مركز العنقاء</h1>
+          <p>
+            نقدم أفضل الحلول التعليمية والتدريبية والاستشارية بأعلى معايير
+            الجودة والاحترافية لمستقبل أفضل.
+          </p>
+          <a href="#about" class="main-btn">اكتشف المزيد</a>
         </div>
+        <!-- الصورة على اليمين حسب الطلب -->
+        <div class="hero-image">
+          <img
+            src="https://images.unsplash.com/photo-1531482615713-2afd69097998?auto=format&fit=crop&w=600&q=80"
+            alt="تعليم وتدريب"
+          />
+        </div>
+      </div>
     </section>
 
     <!-- 2. سكشن عن المركز (About Us) - بحجم شاشة كاملة -->
     <section id="about" class="full-screen-section about-section">
-        <div class="container">
-            <h2 class="section-title">عن المركز</h2>
-            <div class="about-grid">
-                <div class="about-card">
-                    <i class="fa-solid fa-bullseye"></i>
-                    <h3>رؤيتنا</h3>
-                    <p>الريادة في تقديم الخدمات التعليمية والتطويرية وبناء بيئة داعمة ومحفزة للطاقات.</p>
-                </div>
-                <div class="about-card">
-                    <i class="fa-solid fa-eye"></i>
-                    <h3>رسالتنا</h3>
-                    <p>تمكين الأفراد وتقديم استشارات وبرامج متخصصة ترتقي بالمستوى المهني والمعرفي.</p>
-                </div>
-                <div class="about-card">
-                    <i class="fa-solid fa-star"></i>
-                    <h3>قيمنا</h3>
-                    <p>الاحترافية، الجودة العالية، الأمانة، والابتكار المستمر في كافة خدماتنا.</p>
-                </div>
-            </div>
+      <div class="container">
+        <h2 class="section-title">عن المركز</h2>
+        <div class="about-grid">
+          <div class="about-card">
+            <i class="fa-solid fa-bullseye"></i>
+            <h3>رؤيتنا</h3>
+            <p>
+              الريادة في تقديم الخدمات التعليمية والتطويرية وبناء بيئة داعمة
+              ومحفزة للطاقات.
+            </p>
+          </div>
+          <div class="about-card">
+            <i class="fa-solid fa-eye"></i>
+            <h3>رسالتنا</h3>
+            <p>
+              تمكين الأفراد وتقديم استشارات وبرامج متخصصة ترتقي بالمستوى المهني
+              والمعرفي.
+            </p>
+          </div>
+          <div class="about-card">
+            <i class="fa-solid fa-star"></i>
+            <h3>قيمنا</h3>
+            <p>
+              الاحترافية، الجودة العالية، الأمانة، والابتكار المستمر في كافة
+              خدماتنا.
+            </p>
+          </div>
         </div>
+      </div>
     </section>
 
     <!-- 3. سكشن الأعمال (Works) - بحجم شاشة كاملة -->
     <section id="works" class="full-screen-section works-section">
-        <div class="container">
-            <h2 class="section-title">أعمالنا ومشاريعنا</h2>
-            <div class="works-grid">
-                <div class="work-box">
-                    <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=400&q=80" alt="مشروع 1">
-                    <h3>الدورات التدريبية المتقدمة</h3>
-                    <p>برامج متخصصة لبناء وتطوير المهارات.</p>
-                </div>
-                <div class="work-box">
-                    <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=400&q=80" alt="مشروع 2">
-                    <h3>الاستشارات المتخصصة</h3>
-                    <p>جلسات استشارية فردية والجماعية بجودة عالية.</p>
-                </div>
-                <div class="work-box">
-                    <img src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=400&q=80" alt="مشروع 3">
-                    <h3>ورش العمل التفاعلية</h3>
-                    <p>أنشطة تفاعلية تدمج المعرفة بالتطبيق العملي.</p>
-                </div>
-            </div>
+      <div class="container">
+        <h2 class="section-title">أعمالنا ومشاريعنا</h2>
+        <div class="works-grid">
+          <div class="work-box">
+            <img
+              src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=400&q=80"
+              alt="مشروع 1"
+            />
+            <h3>الدورات التدريبية المتقدمة</h3>
+            <p>برامج متخصصة لبناء وتطوير المهارات.</p>
+          </div>
+          <div class="work-box">
+            <img
+              src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=400&q=80"
+              alt="مشروع 2"
+            />
+            <h3>الاستشارات المتخصصة</h3>
+            <p>جلسات استشارية فردية والجماعية بجودة عالية.</p>
+          </div>
+          <div class="work-box">
+            <img
+              src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=400&q=80"
+              alt="مشروع 3"
+            />
+            <h3>ورش العمل التفاعلية</h3>
+            <p>أنشطة تفاعلية تدمج المعرفة بالتطبيق العملي.</p>
+          </div>
         </div>
+      </div>
     </section>
 
     <!-- 4. الفوتر (Footer) - معلومات التواصل -->
     <footer id="footer" class="footer-section">
-        <div class="container footer-content">
-            <div class="footer-col">
-                <h3>مركز العنقاء</h3>
-                <p>وجهتك الأولى للتميز والتدريب المهني والاستشاري.</p>
-            </div>
-            <div class="footer-col">
-                <h3>روابط سريعة</h3>
-                <a href="#home">الرئيسية</a>
-                <a href="#about">عن المركز</a>
-                <a href="#works">أعمالنا</a>
-            </div>
-            <div class="footer-col">
-                <h3>معلومات التواصل</h3>
-                <p><i class="fa-solid fa-location-dot"></i> العنوان: المركز الرئيسي، شارع التميز</p>
-                <p><i class="fa-solid fa-phone"></i> الهواتف: +000 123 456 789</p>
-                <p><i class="fa-solid fa-envelope"></i> البريد: info@anqaa-center.com</p>
-            </div>
+      <div class="container footer-content">
+        <div class="footer-col">
+          <h3>مركز العنقاء</h3>
+          <p>وجهتك الأولى للتميز والتدريب المهني والاستشاري.</p>
         </div>
-        <div class="footer-bottom">
-            <p>جميع الحقوق محفوظة © 2026 مركز العنقاء</p>
+        <div class="footer-col">
+          <h3>روابط سريعة</h3>
+          <a href="#home">الرئيسية</a>
+          <a href="#about">عن المركز</a>
+          <a href="#works">أعمالنا</a>
         </div>
+        <div class="footer-col">
+          <h3>معلومات التواصل</h3>
+          <p>
+            <i class="fa-solid fa-location-dot"></i> العنوان: المركز الرئيسي،
+            شارع التميز
+          </p>
+          <p><i class="fa-solid fa-phone"></i> الهواتف: +000 123 456 789</p>
+          <p>
+            <i class="fa-solid fa-envelope"></i> البريد: info@anqaa-center.com
+          </p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>جميع الحقوق محفوظة © 2026 مركز العنقاء</p>
+      </div>
     </footer>
 
     <!-- ربط ملف الديناميكية والتفاعل الخارجي -->
     <script src="js/script.js"></script>
-</body>
+  </body>
 </html>

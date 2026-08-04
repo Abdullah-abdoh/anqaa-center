@@ -1,600 +1,557 @@
 /* الألوان والمتغيرات الأساسية */
 :root {
-    --primary-color: #0888ca;
-    --primary-color2: #f8f9fa;
-    --bg-color: #f8f9fa;
-    --text-color: #333333;
-    --card-bg: #ffffff;
-    --nav-bg: #0888ca;
-    --border-color: #e0e0e0;
-    --border-color2:  #0866ca;
-    --transition: all 0.3s ease;
+  --primary-color: #0888ca;
+  --primary-color2: #f8f9fa;
+  --primary-color3: #076899;
+  --bg-color: #f8f9fa;
+  --text-color: #333333;
+  --card-bg: #ffffff;
+  --nav-bg: #0888ca;
+  --border-color: #e0e0e0;
+  --border-color2: #0866ca;
+  --transition: all 0.3s ease;
 }
 
 /* الوضع الليلي (Dark Mode) */
 body.dark-mode {
-    --bg-color: #121212;
-    --text-color: #f1f1f1;
-    --card-bg: #1e1e1e;
-    --nav-bg: #1a1a1a;
-    --border-color: #333333;
+  --primary-color3: #0888ca;
+  --bg-color: #121212;
+  --text-color: #f1f1f1;
+  --card-bg: #1e1e1e;
+  --nav-bg: #1a1a1a;
+  --border-color: #333333;
 }
 
 * {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-    scroll-behavior: smooth;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  scroll-behavior: smooth;
 }
 
 body {
-    background-color: var(--bg-color);
-    color: var(--text-color);
-    transition: var(--transition);
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  transition: var(--transition);
 }
 
 /* شاشة التحميل (Preloader) */
 #preloader {
-    position: fixed;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 100vh;
-    background-color: var(--bg-color);
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    z-index: 9999;
-    transition: opacity 0.5s ease;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100vh;
+  background-color: var(--bg-color);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+  transition: opacity 0.5s ease;
 }
 
 .loader-content {
-    text-align: center;
+  text-align: center;
 }
 
 .preloader-logo {
-    width: 100px;
-    height: 100px;
-    object-fit: contain;
-    margin-bottom: 20px;
-    animation: pulse 1.5s infinite;
+  width: 100px;
+  height: 100px;
+  object-fit: contain;
+  margin-bottom: 20px;
+  animation: pulse 1.5s infinite;
 }
 
 .spinner {
-    width: 40px;
-    height: 40px;
-    border: 4px solid var(--border-color);
-    border-top: 4px solid var(--primary-color);
-    border-radius: 50%;
-    animation: spin 1s linear infinite;
-    margin: 0 auto;
+  width: 40px;
+  height: 40px;
+  border: 4px solid var(--border-color);
+  border-top: 4px solid var(--primary-color);
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+  margin: 0 auto;
 }
 
 @keyframes spin {
-    0% { transform: rotate(0deg); }
-    100% { transform: rotate(360deg); }
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
 }
 
 @keyframes pulse {
-    0% { transform: scale(1); opacity: 1; }
-    50% { transform: scale(1.08); opacity: 0.8; }
-    100% { transform: scale(1); opacity: 1; }
+  0% {
+    transform: scale(1);
+    opacity: 1;
+  }
+  50% {
+    transform: scale(1.08);
+    opacity: 0.8;
+  }
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
 }
 
 /* الناف بار الثابتة */
 .navbar {
-    position: fixed;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 75px;
-    background-color: var(--nav-bg);
-    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
-    z-index: 1000;
-    display: flex;
-    align-items: center;
-    border-bottom: 1px solid var(--border-color);
-    transition: var(--transition);
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 75px;
+  background-color: var(--nav-bg);
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  border-bottom: 1px solid var(--border-color);
+  transition: var(--transition);
 }
 
 .nav-container {
-    max-width: 1200px;
-    width: 100%;
-    margin: 0 auto;
-    padding: 0 20px;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
+  max-width: 1200px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 0 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
 }
 
 .logo-area {
-    display: flex;
-    align-items: center;
-    gap: 10px;
-    font-weight: bold;
-    font-size: 20px;
-    color: var(--primary-color);
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: bold;
+  font-size: 20px;
+  color: var(--text-color);
 }
 
 .nav-logo {
-    width: 35px;
-    height: 35px;
-    object-fit: contain;
+  width: 35px;
+  height: 35px;
+  object-fit: contain;
 }
 
 .nav-links {
-    display: flex;
-    gap: 25px;
+  display: flex;
+  gap: 25px;
 }
 
 .nav-links a {
-    text-decoration: none;
-    color: var(--text-color);
-    font-weight: 500;
-    transition: var(--transition);
+  text-decoration: none;
+  color: var(--text-color);
+  font-weight: 500;
+  transition: var(--transition);
 }
 
 .nav-links a:hover {
-    color: var(--primary-color2);
+  color: var(--primary-color2);
 }
 
 .nav-actions {
-    display: flex;
-    align-items: center;
-    gap: 15px;
+  display: flex;
+  align-items: center;
+  gap: 15px;
 }
 
 .icon-btn {
-    background: transparent;
-    border: 2px solid var(--border-color);
-    color: var(--text-color);
-    width: 40px;
-    height: 40px;
-    border-radius: 50%;
-    cursor: pointer;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    transition: var(--transition);
+  background: transparent;
+  border: 2px solid var(--border-color);
+  color: var(--text-color);
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: var(--transition);
 }
 
 .icon-btn:hover {
-    border-color: var(--border-color2);
-    color: var(--border-color2);
+  border-color: var(--border-color2);
+  color: var(--border-color2);
 }
 
 .login-btn {
-    background-color: var(--primary-color);
-    color: white;
-    padding: 8px 20px;
-    border-radius: 6px;
-    text-decoration: none;
-    font-weight: 600;
-    transition: var(--transition);
+  background-color: var(--primary-color3);
+  color: white;
+  padding: 8px 20px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: var(--transition);
 }
 
 .login-btn:hover {
-    opacity: 0.9;
-    transform: translateY(-2px);
+  opacity: 0.9;
+  transform: translateY(-2px);
+}
+.menu-toggle-btn {
+  display: none;
 }
 
 /* السكاشن ذات الحجم الكامل (Full Screen Sections) */
 .full-screen-section {
-    min-height: 100vh;
-    padding-top: 75px; /* لإعطاء مساحة للناف بار الثابتة */
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    padding-left: 20px;
-    padding-right: 20px;
+  min-height: 100vh;
+  padding-top: 75px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding-left: 20px;
+  padding-right: 20px;
 }
 
 .container {
-    max-width: 1200px;
-    width: 100%;
-    margin: 0 auto;
+  max-width: 1200px;
+  width: 100%;
+  margin: 0 auto;
 }
 
 /* 1. سكشن الرئيسية */
 .hero-content {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 40px;
-    width: 100%;
-    max-width: 1200px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+  width: 100%;
+  max-width: 1200px;
 }
 
 .hero-text {
-    flex: 1;
+  flex: 1;
 }
 
 .hero-text h1 {
-    font-size: 42px;
-    margin-bottom: 20px;
-    color: var(--primary-color);
+  font-size: 42px;
+  margin-bottom: 20px;
+  color: var(--primary-color);
 }
 
 .hero-text p {
-    font-size: 18px;
-    line-height: 1.6;
-    margin-bottom: 30px;
-    opacity: 0.9;
+  font-size: 18px;
+  line-height: 1.6;
+  margin-bottom: 30px;
+  opacity: 0.9;
 }
 
 .main-btn {
-    display: inline-block;
-    background-color: var(--primary-color);
-    color: white;
-    padding: 12px 30px;
-    border-radius: 8px;
-    text-decoration: none;
-    font-weight: bold;
-    transition: var(--transition);
+  display: inline-block;
+  background-color: var(--primary-color);
+  color: white;
+  padding: 12px 30px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: var(--transition);
 }
 
 .main-btn:hover {
-    transform: translateY(-3px);
-    box-shadow: 0 5px 15px rgba(8, 136, 202, 0.3);
+  transform: translateY(-3px);
+  box-shadow: 0 5px 15px rgba(8, 136, 202, 0.3);
 }
 
 .hero-image {
-    flex: 1;
-    display: flex;
-    justify-content: center;
+  flex: 1;
+  display: flex;
+  justify-content: center;
 }
 
 .hero-image img {
-    width: 100%;
-    max-width: 500px;
-    border-radius: 15px;
-    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+  width: 100%;
+  max-width: 500px;
+  border-radius: 15px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
 }
 
 /* عناوين السكاشن العامة */
 .section-title {
-    text-align: center;
-    font-size: 32px;
-    margin-bottom: 50px;
-    color: var(--primary-color);
-    position: relative;
+  text-align: center;
+  font-size: 32px;
+  margin-bottom: 50px;
+  color: var(--primary-color);
+  position: relative;
 }
 
 .section-title::after {
-    content: '';
-    position: absolute;
-    bottom: -10px;
-    left: 50%;
-    transform: translateX(-50%);
-    width: 60px;
-    height: 3px;
-    background-color: var(--primary-color);
-    border-radius: 2px;
+  content: "";
+  position: absolute;
+  bottom: -10px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 60px;
+  height: 3px;
+  background-color: var(--primary-color);
+  border-radius: 2px;
 }
 
 /* 2. سكشن عن المركز */
 .about-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-    gap: 30px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 30px;
 }
 
 .about-card {
-    background-color: var(--card-bg);
-    padding: 40px 30px;
-    border-radius: 12px;
-    text-align: center;
-    box-shadow: 0 5px 15px rgba(0,0,0,0.03);
-    border: 1px solid var(--border-color);
-    transition: var(--transition);
+  background-color: var(--card-bg);
+  padding: 40px 30px;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.03);
+  border: 1px solid var(--border-color);
+  transition: var(--transition);
 }
 
 .about-card:hover {
-    transform: translateY(-5px);
-    border-color: var(--primary-color);
+  transform: translateY(-5px);
+  border-color: var(--primary-color);
 }
 
 .about-card i {
-    font-size: 40px;
-    color: var(--primary-color);
-    margin-bottom: 20px;
+  font-size: 40px;
+  color: var(--primary-color);
+  margin-bottom: 20px;
 }
 
 .about-card h3 {
-    margin-bottom: 15px;
-    font-size: 22px;
+  margin-bottom: 15px;
+  font-size: 22px;
 }
 
 .about-card p {
-    color: var(--text-color);
-    opacity: 0.8;
-    line-height: 1.6;
+  color: var(--text-color);
+  opacity: 0.8;
+  line-height: 1.6;
 }
 
 /* 3. سكشن الأعمال */
 .works-section {
-    background-color: var(--card-bg);
+  background-color: var(--card-bg);
 }
 
 .works-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
-    gap: 30px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 30px;
 }
 
 .work-box {
-    background-color: var(--bg-color);
-    border-radius: 12px;
-    overflow: hidden;
-    border: 1px solid var(--border-color);
-    transition: var(--transition);
+  background-color: var(--bg-color);
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid var(--border-color);
+  transition: var(--transition);
 }
 
 .work-box:hover {
-    transform: translateY(-5px);
-    box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+  transform: translateY(-5px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
 }
 
 .work-box img {
-    width: 100%;
-    height: 200px;
-    object-fit: cover;
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
 }
 
 .work-box h3 {
-    padding: 20px 20px 10px;
-    font-size: 20px;
+  padding: 20px 20px 10px;
+  font-size: 20px;
 }
 
 .work-box p {
-    padding: 0 20px 20px;
-    color: var(--text-color);
-    opacity: 0.8;
-    font-size: 14px;
+  padding: 0 20px 20px;
+  color: var(--text-color);
+  opacity: 0.8;
+  font-size: 14px;
 }
 
 /* 4. الفوتر (Footer) */
 .footer-section {
-    background-color: #1a1a1a;
-    color: #ffffff;
-    padding-top: 60px;
+  background-color: #1a1a1a;
+  color: #ffffff;
+  padding-top: 60px;
 }
 
 .footer-content {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-    gap: 40px;
-    padding-bottom: 40px;
-    border-bottom: 1px solid #333;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 40px;
+  padding-bottom: 40px;
+  border-bottom: 1px solid #333;
 }
 
 .footer-col h3 {
-    color: var(--primary-color);
-    margin-bottom: 20px;
-    font-size: 20px;
+  color: var(--primary-color);
+  margin-bottom: 20px;
+  font-size: 20px;
 }
 
-.footer-col p, .footer-col a {
-    color: #b0b0b0;
-    margin-bottom: 12px;
-    display: block;
-    text-decoration: none;
-    transition: var(--transition);
-    font-size: 14px;
+.footer-col p,
+.footer-col a {
+  color: #b0b0b0;
+  margin-bottom: 12px;
+  display: block;
+  text-decoration: none;
+  transition: var(--transition);
+  font-size: 14px;
 }
 
 .footer-col a:hover {
-    color: var(--primary-color);
-    padding-right: 5px;
+  color: var(--primary-color);
+  padding-right: 5px;
 }
 
 .footer-bottom {
-    text-align: center;
-    padding: 20px 0;
-    color: #777;
-    font-size: 13px;
-    background-color: #121212;
+  text-align: center;
+  padding: 20px 0;
+  color: #777;
+  font-size: 13px;
+  background-color: #121212;
 }
 
-/* التصميم المتجاوب للهواتف (Responsive Design) */
-@media (max-width: 768px) {
-    .hero-content {
-        flex-direction: column-reverse;
-        text-align: center;
-        padding-top: 20px;
-    }
+/* التجاوب لشاشات التاب والجوال (Responsive Design for Tablets & Mobiles up to 1024px) */
+@media (max-width: 1024px) {
+  .hero-content {
+    flex-direction: column-reverse;
+    text-align: center;
+    padding-top: 20px;
+  }
 
-    .hero-text h1 {
-        font-size: 30px;
-    }
+  .hero-text h1 {
+    font-size: 30px;
+  }
 
-    .nav-links {
-        display: none; /* يمكن تطويرها بقائمة منسدلة مستقبلاً */
-    }
-} 
+  .menu-toggle-btn {
+    display: flex;
+  }
+  
+  .nav-links {
+    position: fixed;
+    top: 75px;
+    right: -100%; /* مخفية خارج الشاشة جهة اليمين */
+    width: 260px;
+    height: calc(100vh - 75px);
+    background-color: var(--card-bg);
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 30px 20px;
+    gap: 20px;
+    box-shadow: -5px 0 20px rgba(0, 0, 0, 0.15);
+    transition: right 0.35s ease-in-out;
+    z-index: 999;
+    border-left: 1px solid var(--border-color);
+  }
+
+  /* عند تفعيل القائمة تظهر بالسحب للداخل */
+  .nav-links.active {
+    right: 0;
+  }
+
+  .nav-links a {
+    font-size: 18px;
+    width: 100%;
+    padding: 10px 0;
+    border-bottom: 1px solid var(--border-color);
+  }
+}
+
 /* --- تنسيقات صفحة الطبيب (Doctor Page Styles) --- */
 .doctor-section {
-    min-height: calc(100vh - 75px);
-    padding: 100px 20px 50px 20px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
+  min-height: calc(100vh - 75px);
+  padding: 100px 20px 50px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
 }
 
 .doctor-profile-wrapper {
-    background-color: var(--card-bg);
-    border-radius: 16px;
-    box-shadow: 0 10px 30px rgba(0,0,0,0.06);
-    border: 1px solid var(--border-color);
-    padding: 40px;
-    max-width: 1000px;
-    width: 100%;
-    display: flex;
-    gap: 40px;
-    align-items: center;
-    transition: var(--transition);
+  background-color: var(--card-bg);
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.06);
+  border: 1px solid var(--border-color);
+  padding: 40px;
+  max-width: 1000px;
+  width: 100%;
+  display: flex;
+  gap: 40px;
+  align-items: center;
+  transition: var(--transition);
 }
 
 .doctor-img-box {
-    flex-shrink: 0;
-    text-align: center;
+  flex-shrink: 0;
+  text-align: center;
 }
 
 .doctor-img-box img {
-    width: 220px;
-    height: 220px;
-    border-radius: 50%;
-    object-fit: cover;
-    border: 4px solid var(--primary-color);
-    box-shadow: 0 5px 15px rgba(8, 136, 202, 0.2);
+  width: 220px;
+  height: 220px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 4px solid var(--primary-color);
+  box-shadow: 0 5px 15px rgba(8, 136, 202, 0.2);
 }
 
 .doctor-info-box {
-    flex: 1;
+  flex: 1;
 }
 
 .doctor-name {
-    font-size: 28px;
-    color: var(--primary-color);
-    margin-bottom: 8px;
+  font-size: 28px;
+  color: var(--primary-color);
+  margin-bottom: 8px;
 }
 
 .doctor-specialty {
-    font-size: 18px;
-    font-weight: 600;
-    color: var(--text-color);
-    opacity: 0.85;
-    margin-bottom: 20px;
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--text-color);
+  opacity: 0.85;
+  margin-bottom: 20px;
 }
 
 .doctor-bio {
-    font-size: 15px;
-    line-height: 1.8;
-    color: var(--text-color);
-    opacity: 0.9;
-    margin-bottom: 25px;
+  font-size: 15px;
+  line-height: 1.8;
+  color: var(--text-color);
+  opacity: 0.9;
+  margin-bottom: 25px;
 }
 
 .doctor-meta-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-    gap: 15px;
-    border-top: 1px solid var(--border-color);
-    padding-top: 20px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 15px;
+  border-top: 1px solid var(--border-color);
+  padding-top: 20px;
 }
 
 .meta-item {
-    font-size: 14px;
-    color: var(--text-color);
+  font-size: 14px;
+  color: var(--text-color);
 }
 
 .meta-item strong {
-    color: var(--primary-color);
-    display: block;
-    margin-bottom: 3px;
+  color: var(--primary-color);
+  display: block;
+  margin-bottom: 3px;
 }
 
 /* التجاوب مع الهواتف والأجهزة اللوحية لصفحة الطبيب */
 @media (max-width: 768px) {
-    .doctor-profile-wrapper {
-        flex-direction: column;
-        text-align: center;
-        padding: 25px;
-    }
-    .doctor-meta-grid {
-        text-align: right;
-    }
-}/* --- تنسيقات صفحة الطبيب (Doctor Page Styles) --- */
-.doctor-section {
-    min-height: calc(100vh - 75px);
-    padding: 100px 20px 50px 20px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-}
-
-.doctor-profile-wrapper {
-    background-color: var(--card-bg);
-    border-radius: 16px;
-    box-shadow: 0 10px 30px rgba(0,0,0,0.06);
-    border: 1px solid var(--border-color);
-    padding: 40px;
-    max-width: 1000px;
-    width: 100%;
-    display: flex;
-    gap: 40px;
-    align-items: center;
-    transition: var(--transition);
-}
-
-.doctor-img-box {
-    flex-shrink: 0;
+  .doctor-profile-wrapper {
+    flex-direction: column;
     text-align: center;
-}
-
-.doctor-img-box img {
-    width: 220px;
-    height: 220px;
-    border-radius: 50%;
-    object-fit: cover;
-    border: 4px solid var(--primary-color);
-    box-shadow: 0 5px 15px rgba(8, 136, 202, 0.2);
-}
-
-.doctor-info-box {
-    flex: 1;
-}
-
-.doctor-name {
-    font-size: 28px;
-    color: var(--primary-color);
-    margin-bottom: 8px;
-}
-
-.doctor-specialty {
-    font-size: 18px;
-    font-weight: 600;
-    color: var(--text-color);
-    opacity: 0.85;
-    margin-bottom: 20px;
-}
-
-.doctor-bio {
-    font-size: 15px;
-    line-height: 1.8;
-    color: var(--text-color);
-    opacity: 0.9;
-    margin-bottom: 25px;
-}
-
-.doctor-meta-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-    gap: 15px;
-    border-top: 1px solid var(--border-color);
-    padding-top: 20px;
-}
-
-.meta-item {
-    font-size: 14px;
-    color: var(--text-color);
-}
-
-.meta-item strong {
-    color: var(--primary-color);
-    display: block;
-    margin-bottom: 3px;
-}
-
-/* التجاوب مع الهواتف والأجهزة اللوحية لصفحة الطبيب */
-@media (max-width: 768px) {
-    .doctor-profile-wrapper {
-        flex-direction: column;
-        text-align: center;
-        padding: 25px;
-    }
-    .doctor-meta-grid {
-        text-align: right;
-    }
+    padding: 25px;
+  }
+  .doctor-meta-grid {
+    text-align: right;
+  }
 }
