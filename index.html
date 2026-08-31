@@ -3,10 +3,10 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>مركز العنقاء الطبي والتعليمي</title>
+    <title>مؤسسة العنقاء للتعليم والتنمية</title>
     <!-- ربط ملف التنسيق الخارجي -->
     <link rel="stylesheet" href="css/style.css" />
-    <!-- مكتبة الأيقونات لتصميم الأزرار والناف بار -->
+    <!-- مكتبة الأيقونات لتصميم الأزرار والناف بار والخدمات -->
     <link
       rel="stylesheet"
       href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
@@ -16,8 +16,7 @@
     <!-- شاشة التحميل (Preloader) -->
     <div id="preloader">
       <div class="loader-content">
-        <!-- [ملاحظة: ضع مسار اللوغو الخاص بك هنا في خانة src، مثلاً: images/logo.png] -->
-        <img src="image/logo.png" alt="شعار المركز" class="preloader-logo" />
+        <img src="image/logo.png" alt="شعار مؤسسة العنقاء" class="preloader-logo" />
         <div class="spinner"></div>
       </div>
     </div>
@@ -27,30 +26,25 @@
       <div class="nav-container">
         <!-- اللوغو -->
         <div class="logo-area">
-          <!-- [ملاحظة: ضع مسار اللوغو المصغر هنا في خانة src] -->
           <img src="image/logo.png" alt="Logo" class="nav-logo" />
-          <span>مركز العنقاء</span>
+          <span>مؤسسة العنقاء</span>
         </div>
 
         <!-- الروابط المرجعية -->
         <nav class="nav-links">
           <a href="#home">الرئيسية</a>
-          <a href="#about">عن المركز</a>
-          <a href="#works">أعمالنا</a>
+          <a href="#about">عن المؤسسة</a>
+          <a href="#services">خدماتنا واختصاصاتنا</a>
+          <a href="#projects">مشاريعنا</a>
           <a href="#footer">تواصل معنا</a>
-          <a href="doctor.html">الأطباء</a>
         </nav>
 
-        <!-- الأزرار (تسجيل الدخول + تبديل الوضع) -->
+        <!-- الأزرار (تبديل الوضع والقائمة) -->
         <div class="nav-actions">
-          <button
-            id="theme-toggle"
-            class="icon-btn"
-            title="تبديل الوضع الليلي/النهاري"
+          <button id="theme-toggle"  class="icon-btn" title="تبديل الوضع الليلي/النهاري"
           >
             <i class="fa-solid fa-moon"></i>
           </button>
-          <a href="#" class="login-btn">تسجيل الدخول</a>
           <button
             id="menu-btn"
             class="icon-btn menu-toggle-btn"
@@ -62,120 +56,162 @@
       </div>
     </header>
 
-    <!-- 1. سكشن الرئيسية (Hero Section) - بحجم شاشة كاملة -->
+    <!-- 1. سكشن الرئيسية (Hero Section) -->
     <section id="home" class="full-screen-section hero-section">
       <div class="hero-content">
         <div class="hero-text">
-          <h1>أهلاً بكم في مركز العنقاء</h1>
+          <h1>صناعة الفرق في عالم ذو الهمم</h1>
           <p>
-            نقدم أفضل الحلول التعليمية والتدريبية والاستشارية بأعلى معايير
-            الجودة والاحترافية لمستقبل أفضل.
+            مؤسسة العنقاء للتعليم والتنمية، نرسم خارطة الطريق للأجيال القادمة، ونمكن أطفالنا من ذوي الهمم والقدرات الخاصة بخدمات تعليمية وتأهيلية متخصصة تخلق بيئة دامجة وآمنة.
           </p>
-          <a href="#about" class="main-btn">اكتشف المزيد</a>
+          <a href="#services" class="main-btn">تعرف على اختصاصاتنا</a>
+          
         </div>
-        <!-- الصورة على اليمين حسب الطلب -->
         <div class="hero-image">
+          <!-- صورة تعبيرية مؤقتة عن الأمل والتعليم -->
           <img
-            src="https://images.unsplash.com/photo-1531482615713-2afd69097998?auto=format&fit=crop&w=600&q=80"
-            alt="تعليم وتدريب"
+            src="https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?auto=format&fit=crop&w=600&q=80"
+            alt="أطفال ذوي الهمم"
           />
         </div>
       </div>
     </section>
 
-    <!-- 2. سكشن عن المركز (About Us) - بحجم شاشة كاملة -->
+    <!-- 2. سكشن عن المؤسسة (About Us) -->
     <section id="about" class="full-screen-section about-section">
       <div class="container">
-        <h2 class="section-title">عن المركز</h2>
+        <h2 class="section-title">عن المؤسسة</h2>
         <div class="about-grid">
           <div class="about-card">
-            <i class="fa-solid fa-bullseye"></i>
+            <i class="fa-solid fa-eye"></i>
             <h3>رؤيتنا</h3>
             <p>
-              الريادة في تقديم الخدمات التعليمية والتطويرية وبناء بيئة داعمة
-              ومحفزة للطاقات.
+              أن نكون نموذجاً رائداً وملهماً إقليمياً في تمكين ذوي الهمم، من خلال منظومة خدمات تعتمد على الابتكار والشراكات لخلق بيئة دامجة تتيح لهم حياة مستقلة ومنتجة.
             </p>
           </div>
           <div class="about-card">
-            <i class="fa-solid fa-eye"></i>
+            <i class="fa-solid fa-bullseye"></i>
             <h3>رسالتنا</h3>
             <p>
-              تمكين الأفراد وتقديم استشارات وبرامج متخصصة ترتقي بالمستوى المهني
-              والمعرفي.
+              صناعة الفرق في عالم الإعاقة عبر تقديم الرعاية والخدمات المتخصصة بهدف تعزيز اندماجهم في المجتمع وتمكينهم من الوصول إلى حقوقهم كاملة.
             </p>
           </div>
           <div class="about-card">
-            <i class="fa-solid fa-star"></i>
-            <h3>قيمنا</h3>
+            <i class="fa-solid fa-leaf"></i>
+            <h3>فلسفتنا</h3>
             <p>
-              الاحترافية، الجودة العالية، الأمانة، والابتكار المستمر في كافة
-              خدماتنا.
+              "من رحم الألم يولد الأمل". خرجنا من الرماد لنحلق في آفاق واسعة ونتجاوز الحدود بمشاريع ترافق أبناءنا في كل مراحل حياتهم لتضيء لهم الطريق.
             </p>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- 3. سكشن الأعمال (Works) - بحجم شاشة كاملة -->
-    <section id="works" class="full-screen-section works-section">
+    <!-- 3. سكشن الاختصاصات والخدمات (Services) -->
+    <section id="services" class="full-screen-section services-section">
       <div class="container">
-        <h2 class="section-title">أعمالنا ومشاريعنا</h2>
-        <div class="works-grid">
-          <div class="work-box">
-            <img
-              src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=400&q=80"
-              alt="مشروع 1"
-            />
-            <h3>الدورات التدريبية المتقدمة</h3>
-            <p>برامج متخصصة لبناء وتطوير المهارات.</p>
+        <h2 class="section-title">الاختصاصات وخدمات التأهيل</h2>
+        <p class="section-subtitle">لأطفالنا من ذوي الهمم والقدرات الخاصة</p>
+        <div class="services-grid">
+          <div class="service-card">
+            <i class="fa-solid fa-hand-holding-medical"></i>
+            <h3>العلاج الوظيفي</h3>
+            <p>تنمية المهارات الحركية الدقيقة، وتعزيز الاعتماد على النفس، وتطوير القدرات اللازمة للأنشطة اليومية باستقلالية.</p>
           </div>
-          <div class="work-box">
-            <img
-              src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=400&q=80"
-              alt="مشروع 2"
-            />
-            <h3>الاستشارات المتخصصة</h3>
-            <p>جلسات استشارية فردية والجماعية بجودة عالية.</p>
+          <div class="service-card">
+            <i class="fa-solid fa-heart-pulse"></i>
+            <h3>الدعم النفسي</h3>
+            <p>احتواء الأطفال ومساعدتهم على التعبير عن مشاعرهم، وتخفيف الضغوط، وبناء ثقة عالية بالنفس.</p>
           </div>
-          <div class="work-box">
-            <img
-              src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=400&q=80"
-              alt="مشروع 3"
-            />
-            <h3>ورش العمل التفاعلية</h3>
-            <p>أنشطة تفاعلية تدمج المعرفة بالتطبيق العملي.</p>
+          <div class="service-card">
+            <i class="fa-solid fa-brain"></i>
+            <h3>التنمية الفكرية والمعرفية</h3>
+            <p>تنشيط الانتباه، والإدراك، والذاكرة، وتنمية المهارات المعرفية بأساليب تتناسب مع تميز كل طفل.</p>
+          </div>
+          <div class="service-card">
+            <i class="fa-solid fa-book-open-reader"></i>
+            <h3>علاج صعوبات التعلم</h3>
+            <p>تقديم الدعم الأكاديمي المتخصص للأطفال الذين يواجهون تحديات في القراءة، الكتابة، والحساب بطرق مبتكرة.</p>
+          </div>
+          <div class="service-card">
+            <i class="fa-solid fa-child-reaching"></i>
+            <h3>تعديل السلوك</h3>
+            <p>غرس وتنمية السلوكيات الإيجابية، والحد من السلوكيات التي قد تعيق مسيرة تعلم الطفل أو تفاعله مع محيطه.</p>
+          </div>
+          <div class="service-card">
+            <i class="fa-solid fa-chalkboard-user"></i>
+            <h3>التربية الخاصة</h3>
+            <p>تصميم برامج تعليمية وتأهيلية فردية تُفصّل خصيصاً لتلبي احتياجات وقدرات كل طفل على حدة.</p>
+          </div>
+          <div class="service-card">
+            <i class="fa-solid fa-person-walking"></i>
+            <h3>العلاج الفيزيائي</h3>
+            <p>تحسين التوازن والقوة والتناسق الحركي، لتمكين الطفل من تطوير مهاراته الحركية وزيادة استقلاليته.</p>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- 4. الفوتر (Footer) - معلومات التواصل -->
+    <!-- 4. سكشن أبرز المشاريع (Projects) -->
+    <section id="projects" class="full-screen-section works-section">
+      <div class="container">
+        <h2 class="section-title">أبرز مشاريعنا</h2>
+        <div class="works-grid">
+          <div class="work-box">
+            <img src="image/Gemini_Generated_Image_o6kg1vo6kg1vo6kg.jpg" alt="مبادرة الفاتح" />
+            <h3>مبادرة الفاتح للتشخيص والتقييم</h3>
+            <p>تقديم خدمات التشخيص والتقييم المجانية للأطفال ذوي الإعاقة بإشراف فريق طبي متعدد الاختصاصات.</p>
+          </div>
+          <div class="work-box">
+            <img src="image/2.jpg" alt="كن صديقي" />
+            <h3>فعالية كن صديقي</h3>
+            <p>فعاليات ترفيهية ودمج مجتمعي لأطفال طيف التوحد لخلق بيئة متقبلة وداعمة لهم.</p>
+          </div>
+          <div class="work-box">
+            <img src="image/3.jpg" alt="مؤتمر التأهيل" />
+            <h3>مؤتمر التأهيل الخاص</h3>
+            <p>برامج تخصصية يقدمها أطباء لتبادل الخبرات وتشكيل منظومة خدمات متكاملة.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. الفوتر (Footer) -->
     <footer id="footer" class="footer-section">
       <div class="container footer-content">
         <div class="footer-col">
-          <h3>مركز العنقاء</h3>
-          <p>وجهتك الأولى للتميز والتدريب المهني والاستشاري.</p>
+          <h3>مؤسسة العنقاء</h3>
+          <p>للتعليم والتنمية - رقم الإشهار: 606</p>
+          <p>نرسم خارطة الطريق للأجيال القادمة.</p>
         </div>
         <div class="footer-col">
-          <h3>روابط سريعة</h3>
-          <a href="#home">الرئيسية</a>
-          <a href="#about">عن المركز</a>
-          <a href="#works">أعمالنا</a>
+          <h3> شركاء النجاح والداعمون</h3>
+          <p style="color: #ffffff; margin-bottom: 15px;">نعتز بدعم ومساندة شركائنا:</p>
+          <p><i class="fa-solid fa-handshake-angle"></i> شركة الخدمات للمخازن (SWC)</p>
+          <p><i class="fa-solid fa-globe"></i> شركة الفاتح العالمية</p>
+          <p><i class="fa-solid fa-stethoscope"></i> الجمعية الطبية السورية الأمريكية (SAMS)</p>
+        </div>
+        <div class="footer-col">
+          <h3>دعم المؤسسة</h3>
+          <p>ساهم معنا في صناعة الفرق لدعم أطفالنا من ذوي الهمم:</p>
+          <p><strong>البنك الدولي الإسلامي</strong></p>
+          <p>رقم الحساب: 208059</p>
         </div>
         <div class="footer-col">
           <h3>معلومات التواصل</h3>
-          <p>
-            <i class="fa-solid fa-location-dot"></i> العنوان: المركز الرئيسي،
-            شارع التميز
-          </p>
-          <p><i class="fa-solid fa-phone"></i> الهواتف: +000 123 456 789</p>
-          <p>
-            <i class="fa-solid fa-envelope"></i> البريد: info@anqaa-center.com
-          </p>
+          <p><a href=""><i class="fa-solid fa-location-dot"></i></a>سوريا - دمشق - المهاجرين <br> العفيف - جانب حديقة العفيف</p>
+          <p><a href=""><i class="fa-solid fa-phone"></i></a> <span dir="ltr"> 00963 981 024 107</span></p>
+          <p><a href=""><i class="fa-solid fa-envelope"></i></a> info@alankaa.net</p>
+          
+          <!-- أيقونات الفوتر الجديدة -->
+          <div class="footer-socials">
+            <a href="#" class="social-icon facebook" title="فيسبوك"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#" class="social-icon whatsapp" title="واتساب"><i class="fa-brands fa-whatsapp"></i></a>
+          </div>
         </div>
       </div>
       <div class="footer-bottom">
-        <p>جميع الحقوق محفوظة © 2026 مركز العنقاء</p>
+        <p>جميع الحقوق محفوظة © 2026 مؤسسة العنقاء للتعليم والتنمية</p>
       </div>
     </footer>
 
