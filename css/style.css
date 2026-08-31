@@ -159,9 +159,11 @@ body {
   transition: var(--transition);
 }
 
-.icon-btn:hover {
-  border-color: var(--primary-color2);
-  color: var(--primary-color2);
+@media (hover: hover) {
+  .icon-btn:hover {
+    border-color: var(--primary-color2);
+    color: var(--primary-color2);
+  }
 }
 
 .menu-toggle-btn {
